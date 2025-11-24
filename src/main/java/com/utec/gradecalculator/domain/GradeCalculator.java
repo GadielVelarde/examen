@@ -1,0 +1,27 @@
+package com.utec.gradecalculator.domain;
+
+public class GradeCalculator {
+    private AttendancePolicy attendancePolicy;
+    private ExtraPointPolicyByYear extraPolicyByYear;
+    private int academicYear;
+
+    public GradeCalculator(AttendancePolicy attendancePolicy, ExtraPointPolicyByYear extraPolicyByYear, int academicYear) {
+        this.attendancePolicy = attendancePolicy;
+        this.extraPolicyByYear = extraPolicyByYear;
+        this.academicYear = academicYear;
+    }
+
+    public double calculateFinalGrade(Student student) {
+        if (!attendancePolicy.isAttendanceMet(student.getAttendance())) {
+            return 0.0;
+        }
+        double finalGrade = 0.0;
+        for (Evaluation eval : student.getEvaluations()) {
+            finalGrade += eval.getGrade() * eval.getWeight();
+        }
+        if (extraPolicyByYear.isExtraAllowed(academicYear)) {
+            finalGrade += extraPolicyByYear.getExtraPoints(academicYear);
+        }
+        return finalGrade;
+    }
+}
