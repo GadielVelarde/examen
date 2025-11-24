@@ -1,6 +1,7 @@
 package com.utec.gradecalculator.application;
 
-import com.utec.gradecalculator.domain.*;
+import com.utec.gradecalculator.domain.GradeCalculator;
+import com.utec.gradecalculator.domain.Student;
 
 public class TeacherService {
     public double requestFinalGrade(Student student, GradeCalculator calculator) {

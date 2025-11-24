@@ -1,7 +1,8 @@
 package com.utec.gradecalculator.presentation;
 
-import com.utec.gradecalculator.application.*;
-import com.utec.gradecalculator.domain.*;
+import com.utec.gradecalculator.application.GradeCalculatorService;
+import com.utec.gradecalculator.application.TeacherService;
+import com.utec.gradecalculator.domain.Student;
 
 public class GradeCalculatorController {
     private TeacherService teacherService;

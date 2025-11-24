@@ -1,6 +1,9 @@
 package com.utec.gradecalculator.application;
 
-import com.utec.gradecalculator.domain.*;
+import com.utec.gradecalculator.domain.AttendancePolicy;
+import com.utec.gradecalculator.domain.Evaluation;
+import com.utec.gradecalculator.domain.ExtraPointPolicyByYear;
+import com.utec.gradecalculator.domain.Student;
 
 public class GradeCalculatorService {
     private AttendancePolicy attendancePolicy;

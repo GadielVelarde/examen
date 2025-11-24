@@ -1,8 +1,9 @@
 package com.utec.gradecalculator.infrastructure;
 
-import com.utec.gradecalculator.domain.Student;
 import java.util.HashMap;
 import java.util.Map;
+
+import com.utec.gradecalculator.domain.Student;
 
 public class StudentRepository {
     private Map<String, Student> students = new HashMap<>();
